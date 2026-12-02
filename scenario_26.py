@@ -34,4 +34,4 @@ select df1.id,df1.name,df2.id1,df2.name1 from df1 full join df2 on df1.id=df2.id
              when id is null then 'new in target'
         end as comment
     FROM cte
-""").show(
+""").show()
