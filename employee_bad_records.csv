@@ -1,0 +1,19 @@
+
+emp_no,emp_name,dep
+101,Murugan,HealthCare
+Invalid Entry,Description: Bad Record Entry
+102,Kannan,Finance
+103,Mani,IT
+Connection lost,Description: Poor Connection
+104,Pavan,HR
+Bad Record,Description: Corrupt Record
+105,Ravi,Sales
+106,,Marketing
+ABC,Arun,Finance
+107,Prakash,
+108,12345,IT
+109,Suresh,123
+110,Divya,HR,ExtraColumn
+111,Keerthi,Finance
+,,
+112,Ram,Healthcare
